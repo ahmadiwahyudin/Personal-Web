@@ -23,7 +23,7 @@ const publicationsData = [
     venue: "Jurnal Cahaya Mandalika 5 (1), 132-139",
     year: "2024",
     tag: "Digital Media Linguistics",
-    citations: 12,
+    citations: 16,
     desc: "Taxonomy of youth microblogging discourse, lexical mutations, acronym patterns, and conversational norms.",
     link: "https://ojs.cahayamandalika.com/index.php/jcm/article/view/2568"
   },
